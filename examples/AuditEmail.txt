@@ -95,7 +95,7 @@ Aksi / Action: Tulis unit test untuk semua fungsi hitung (skor, level, coverage)
 
 + 1 temuan lagi / more finding(s) — detail lengkap di roadmap (Bab 03) / full detail in the roadmap (Chapter 03).
 
-Lihat roadmap 4 fase / See the 4-phase roadmap (https://example.com/adopsi)
+Lihat roadmap 4 fase / See the 4-phase roadmap (https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/RoadmapPage.html)
 
 Satu audit, satu skor / One audit, one score
 
@@ -107,7 +107,7 @@ One audit, one score — this audit ID and score are identical on the audit emai
 
 ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆
 
-Roadmap adopsi / Adoption roadmap (https://example.com/adopsi) · Panduan migrasi / Migration guide (https://example.com/adopsi) · Berhenti berlangganan / Unsubscribe (https://example.com/unsubscribe)
+Roadmap adopsi / Adoption roadmap (https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/RoadmapPage.html) · Panduan migrasi / Migration guide (https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/RoadmapPage.html) · Berhenti berlangganan / Unsubscribe (https://example.com/unsubscribe)
 
 Dikirim dari / Sent from adopsi@template-nusantara.id — satu alamat pengirim untuk kedua email kit ini / one sender address for both emails in this kit. Anda menerima email ini karena Anda anggota Tim Template Nusantara. / You received this email because you are a member of the Nusantara Template Team.
 

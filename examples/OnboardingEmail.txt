@@ -92,7 +92,7 @@ Satu repo (ferdiakhmadirawan44/weekly-crypto-portfolio-digest), satu terminal, d
 
 Aturan main / Ground rule: tidak ada angka yang diketik tangan di template — skor, coverage dan effort selalu dihitung dari file audit. Kalau angkanya berubah, semua output berubah. / Ground rule: no number is ever typed by hand in a template — score, coverage and effort are always computed from the audit file. If the number changes, every output changes.
 
-Buka roadmap lengkap / Open the full roadmap (https://example.com/adopsi)
+Buka roadmap lengkap / Open the full roadmap (https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/RoadmapPage.html)
 
 Satu audit, satu skor / One audit, one score
 
@@ -104,7 +104,7 @@ One audit, one score — this audit ID and score are identical on the audit emai
 
 ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆
 
-Hasil audit / Audit result (https://example.com/adopsi) · Roadmap adopsi / Adoption roadmap (https://example.com/adopsi) · Berhenti berlangganan / Unsubscribe (https://example.com/unsubscribe)
+Hasil audit / Audit result (https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/RoadmapPage.html) · Roadmap adopsi / Adoption roadmap (https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/RoadmapPage.html) · Berhenti berlangganan / Unsubscribe (https://example.com/unsubscribe)
 
 Dikirim dari / Sent from adopsi@template-nusantara.id — satu alamat pengirim untuk kedua email kit ini / one sender address for both emails in this kit.
 
