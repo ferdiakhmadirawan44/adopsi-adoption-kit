@@ -325,7 +325,7 @@ export const sampleData: AuditData = {
     taglineId: "Dari template pertama ke production dalam 4 minggu",
     taglineEn: "From first template to production in 4 weeks",
     senderEmail: "adopsi@template-nusantara.id",
-    siteUrl: "https://example.com/adopsi",
+    siteUrl: "https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/RoadmapPage.html",
   },
   audit: {
     id: "AUDIT ADOPSI-2026-001",

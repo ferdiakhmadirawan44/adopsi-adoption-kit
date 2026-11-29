@@ -198,7 +198,7 @@ function RoadmapPage({ data = defaultData }: RoadmapPageProps) {
             en="Effort factors: new root 4 h/root · email client 0.5 h/client · computed function 1.5 h/function · output 0.5 h/output"
             size={12}
           />
-          <Button href={data.kit.siteUrl}>Unduh panduan migrasi / Download the migration guide</Button>
+          <Button href="https://ferdiakhmadirawan44.github.io/adopsi-adoption-kit/examples/MigrationGuidePdf.pdf">Unduh panduan migrasi / Download the migration guide</Button>
         </Column>
 
         {/* Proof strip */}
